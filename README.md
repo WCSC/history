@@ -10,6 +10,17 @@ Due to the late start, there are many gaps in our knowledge. Significant effort 
 
 For any historic photos we've collected, see the [photos](photos) directory.
 
+# 2026
+
+## Eboard
+
+- President: Nathon Yam
+- Vice President: Jonathon Kartawidjaja
+- Treasurer: Jacob Dudjak
+- Secretary: Mariam Mahmud
+- System Administrator: Jake Nguyen
+- Public Relations: Jonathon Espinosa
+
 # 2025
 
 The 20th anniversary reunion was hosted on September 19th, 2025 at the MSC at USF.
